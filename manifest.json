@@ -1,0 +1,662 @@
+{
+  "01_Cozy_Christmas": {
+    "background": "background.png",
+    "assets": [
+      {
+        "file": "decorations/pallina_rossa.png",
+        "width": 176,
+        "height": 224
+      },
+      {
+        "file": "decorations/pallina_lavanda.png",
+        "width": 177,
+        "height": 223
+      },
+      {
+        "file": "decorations/fiocco.png",
+        "width": 222,
+        "height": 204
+      },
+      {
+        "file": "decorations/campanella.png",
+        "width": 232,
+        "height": 210
+      },
+      {
+        "file": "decorations/stella_oro.png",
+        "width": 193,
+        "height": 213
+      },
+      {
+        "file": "decorations/bastoncino.png",
+        "width": 194,
+        "height": 227
+      },
+      {
+        "file": "decorations/agrifoglio.png",
+        "width": 193,
+        "height": 195
+      },
+      {
+        "file": "decorations/lucine.png",
+        "width": 357,
+        "height": 146
+      },
+      {
+        "file": "decorations/ramo_abete.png",
+        "width": 324,
+        "height": 181
+      },
+      {
+        "file": "decorations/pigne.png",
+        "width": 220,
+        "height": 196
+      },
+      {
+        "file": "decorations/candela.png",
+        "width": 245,
+        "height": 212
+      },
+      {
+        "file": "decorations/lanterna.png",
+        "width": 166,
+        "height": 221
+      },
+      {
+        "file": "decorations/regali.png",
+        "width": 362,
+        "height": 220
+      },
+      {
+        "file": "decorations/sacco_regali.png",
+        "width": 256,
+        "height": 208
+      },
+      {
+        "file": "decorations/rocce_neve.png",
+        "width": 326,
+        "height": 190
+      },
+      {
+        "file": "decorations/cumulo_neve.png",
+        "width": 314,
+        "height": 157
+      },
+      {
+        "file": "decorations/staccionata.png",
+        "width": 334,
+        "height": 186
+      }
+    ],
+    "source_sheet": "a_wide_landscape_format_christmas_clip_art_sticker.png"
+  },
+  "02_Ceerya_Christmas": {
+    "background": "background.png",
+    "assets": [
+      {
+        "file": "decorations/squaletto_regalo.png",
+        "width": 271,
+        "height": 278
+      },
+      {
+        "file": "decorations/squaletto_renna.png",
+        "width": 255,
+        "height": 284
+      },
+      {
+        "file": "decorations/squaletto_biscotto.png",
+        "width": 271,
+        "height": 279
+      },
+      {
+        "file": "decorations/squaletto_pacco.png",
+        "width": 255,
+        "height": 300
+      },
+      {
+        "file": "decorations/squaletto_lucine.png",
+        "width": 268,
+        "height": 296
+      },
+      {
+        "file": "decorations/squaletto_coperta.png",
+        "width": 348,
+        "height": 277
+      },
+      {
+        "file": "decorations/pallina_rossa.png",
+        "width": 176,
+        "height": 224
+      },
+      {
+        "file": "decorations/pallina_lavanda.png",
+        "width": 177,
+        "height": 223
+      },
+      {
+        "file": "decorations/pallina_squalo.png",
+        "width": 175,
+        "height": 222
+      },
+      {
+        "file": "decorations/fiocco.png",
+        "width": 222,
+        "height": 204
+      },
+      {
+        "file": "decorations/campanella.png",
+        "width": 232,
+        "height": 210
+      },
+      {
+        "file": "decorations/stella_oro.png",
+        "width": 193,
+        "height": 213
+      },
+      {
+        "file": "decorations/bastoncino.png",
+        "width": 194,
+        "height": 227
+      },
+      {
+        "file": "decorations/lucine.png",
+        "width": 357,
+        "height": 146
+      },
+      {
+        "file": "decorations/candela.png",
+        "width": 245,
+        "height": 212
+      },
+      {
+        "file": "decorations/cioccolata.png",
+        "width": 209,
+        "height": 211
+      },
+      {
+        "file": "decorations/regali.png",
+        "width": 362,
+        "height": 220
+      },
+      {
+        "file": "decorations/sacco_regali.png",
+        "width": 256,
+        "height": 208
+      },
+      {
+        "file": "decorations/cumulo_neve.png",
+        "width": 314,
+        "height": 157
+      }
+    ],
+    "source_sheet": "a_wide_landscape_format_christmas_clip_art_sticker.png"
+  },
+  "03_Poro_Wonderland": {
+    "background": "background.png",
+    "assets": [
+      {
+        "file": "decorations/poro_natale.png",
+        "width": 305,
+        "height": 277
+      },
+      {
+        "file": "decorations/poro_regalo.png",
+        "width": 256,
+        "height": 262
+      },
+      {
+        "file": "decorations/poro_renna.png",
+        "width": 277,
+        "height": 313
+      },
+      {
+        "file": "decorations/poro_sciarpa.png",
+        "width": 286,
+        "height": 288
+      },
+      {
+        "file": "decorations/poro_biscotto.png",
+        "width": 278,
+        "height": 258
+      },
+      {
+        "file": "decorations/poro_addormentato.png",
+        "width": 345,
+        "height": 245
+      },
+      {
+        "file": "decorations/poro_snax.png",
+        "width": 200,
+        "height": 201
+      },
+      {
+        "file": "decorations/cristallo.png",
+        "width": 179,
+        "height": 200
+      },
+      {
+        "file": "decorations/fiocco_neve.png",
+        "width": 190,
+        "height": 200
+      },
+      {
+        "file": "decorations/pallina_poro.png",
+        "width": 194,
+        "height": 236
+      },
+      {
+        "file": "decorations/fiocco.png",
+        "width": 237,
+        "height": 209
+      },
+      {
+        "file": "decorations/campanella.png",
+        "width": 202,
+        "height": 212
+      },
+      {
+        "file": "decorations/cartello.png",
+        "width": 245,
+        "height": 233
+      },
+      {
+        "file": "decorations/pupazzo_poro.png",
+        "width": 253,
+        "height": 227
+      },
+      {
+        "file": "decorations/palle_neve.png",
+        "width": 218,
+        "height": 174
+      },
+      {
+        "file": "decorations/cristallo_runico.png",
+        "width": 211,
+        "height": 195
+      },
+      {
+        "file": "decorations/lanterna.png",
+        "width": 179,
+        "height": 221
+      },
+      {
+        "file": "decorations/pigna.png",
+        "width": 187,
+        "height": 196
+      },
+      {
+        "file": "decorations/agrifoglio.png",
+        "width": 302,
+        "height": 215
+      },
+      {
+        "file": "decorations/roccia_runica.png",
+        "width": 252,
+        "height": 189
+      },
+      {
+        "file": "decorations/alberi_neve.png",
+        "width": 202,
+        "height": 205
+      },
+      {
+        "file": "decorations/cristalli.png",
+        "width": 200,
+        "height": 189
+      },
+      {
+        "file": "decorations/cassa_biscotti.png",
+        "width": 213,
+        "height": 201
+      },
+      {
+        "file": "decorations/sacco.png",
+        "width": 227,
+        "height": 212
+      },
+      {
+        "file": "decorations/slitta.png",
+        "width": 238,
+        "height": 202
+      },
+      {
+        "file": "decorations/ponte.png",
+        "width": 387,
+        "height": 199
+      }
+    ],
+    "source_sheet": "a_clean_high_quality_cute_cartoon_sticker_sheet.png"
+  },
+  "04_Ceerya_Signature": {
+    "background": "background.png",
+    "assets": [
+      {
+        "file": "decorations/gatto_dorme.png",
+        "width": 304,
+        "height": 202
+      },
+      {
+        "file": "decorations/cuffie.png",
+        "width": 234,
+        "height": 210
+      },
+      {
+        "file": "decorations/controller.png",
+        "width": 239,
+        "height": 175
+      },
+      {
+        "file": "decorations/tv_cuore.png",
+        "width": 232,
+        "height": 229
+      },
+      {
+        "file": "decorations/libri.png",
+        "width": 228,
+        "height": 217
+      },
+      {
+        "file": "decorations/pianta_ricadente.png",
+        "width": 232,
+        "height": 272
+      },
+      {
+        "file": "decorations/tazza.png",
+        "width": 208,
+        "height": 224
+      },
+      {
+        "file": "decorations/biscotti.png",
+        "width": 178,
+        "height": 169
+      },
+      {
+        "file": "decorations/lampada.png",
+        "width": 190,
+        "height": 218
+      },
+      {
+        "file": "decorations/luna.png",
+        "width": 178,
+        "height": 199
+      },
+      {
+        "file": "decorations/stella_kawaii.png",
+        "width": 170,
+        "height": 180
+      },
+      {
+        "file": "decorations/zampetta.png",
+        "width": 231,
+        "height": 203
+      },
+      {
+        "file": "decorations/cuore.png",
+        "width": 209,
+        "height": 168
+      },
+      {
+        "file": "decorations/squaletto.png",
+        "width": 332,
+        "height": 194
+      },
+      {
+        "file": "decorations/poltrona.png",
+        "width": 302,
+        "height": 223
+      },
+      {
+        "file": "decorations/succulenta.png",
+        "width": 204,
+        "height": 195
+      },
+      {
+        "file": "decorations/clessidra.png",
+        "width": 139,
+        "height": 193
+      },
+      {
+        "file": "decorations/barattolo_stelle.png",
+        "width": 197,
+        "height": 196
+      },
+      {
+        "file": "decorations/foto_tramonto.png",
+        "width": 168,
+        "height": 183
+      },
+      {
+        "file": "decorations/lucine.png",
+        "width": 304,
+        "height": 121
+      },
+      {
+        "file": "decorations/candele.png",
+        "width": 215,
+        "height": 202
+      },
+      {
+        "file": "decorations/nuvola.png",
+        "width": 197,
+        "height": 127
+      },
+      {
+        "file": "decorations/luna_nuvole.png",
+        "width": 207,
+        "height": 161
+      },
+      {
+        "file": "decorations/stella_cadente.png",
+        "width": 209,
+        "height": 151
+      },
+      {
+        "file": "decorations/cristalli.png",
+        "width": 217,
+        "height": 194
+      },
+      {
+        "file": "decorations/cuscini.png",
+        "width": 237,
+        "height": 164
+      },
+      {
+        "file": "decorations/microfono.png",
+        "width": 128,
+        "height": 191
+      },
+      {
+        "file": "decorations/calendario.png",
+        "width": 181,
+        "height": 158
+      },
+      {
+        "file": "decorations/portapenne.png",
+        "width": 118,
+        "height": 168
+      },
+      {
+        "file": "decorations/led.png",
+        "width": 197,
+        "height": 167
+      },
+      {
+        "file": "decorations/mensola.png",
+        "width": 319,
+        "height": 187
+      }
+    ],
+    "source_sheet": "a_clean_high_resolution_cute_chibi_cartoony_stic.png"
+  },
+  "05_Halloween": {
+    "background": "background.png",
+    "assets": [
+      {
+        "file": "decorations/fantasmino.png",
+        "width": 248,
+        "height": 224
+      },
+      {
+        "file": "decorations/fantasma_zucca.png",
+        "width": 305,
+        "height": 250
+      },
+      {
+        "file": "decorations/fantasma_libro.png",
+        "width": 292,
+        "height": 266
+      },
+      {
+        "file": "decorations/gatto_nero.png",
+        "width": 313,
+        "height": 224
+      },
+      {
+        "file": "decorations/fantasma_tazza.png",
+        "width": 229,
+        "height": 250
+      },
+      {
+        "file": "decorations/zucca_strega.png",
+        "width": 334,
+        "height": 273
+      },
+      {
+        "file": "decorations/pozione.png",
+        "width": 200,
+        "height": 208
+      },
+      {
+        "file": "decorations/barattolo.png",
+        "width": 186,
+        "height": 190
+      },
+      {
+        "file": "decorations/lanterna.png",
+        "width": 191,
+        "height": 214
+      },
+      {
+        "file": "decorations/calderone.png",
+        "width": 235,
+        "height": 220
+      },
+      {
+        "file": "decorations/libri_magici.png",
+        "width": 249,
+        "height": 181
+      },
+      {
+        "file": "decorations/pipistrello.png",
+        "width": 276,
+        "height": 139
+      },
+      {
+        "file": "decorations/candele.png",
+        "width": 224,
+        "height": 209
+      },
+      {
+        "file": "decorations/cristalli.png",
+        "width": 191,
+        "height": 176
+      },
+      {
+        "file": "decorations/biscotti.png",
+        "width": 257,
+        "height": 185
+      },
+      {
+        "file": "decorations/teschio.png",
+        "width": 239,
+        "height": 182
+      },
+      {
+        "file": "decorations/lecca_lecca.png",
+        "width": 155,
+        "height": 205
+      },
+      {
+        "file": "decorations/cappello_strega.png",
+        "width": 264,
+        "height": 172
+      },
+      {
+        "file": "decorations/scopa.png",
+        "width": 213,
+        "height": 209
+      },
+      {
+        "file": "decorations/ragnatela_ragno.png",
+        "width": 205,
+        "height": 179
+      },
+      {
+        "file": "decorations/cupcake.png",
+        "width": 176,
+        "height": 214
+      },
+      {
+        "file": "decorations/fiamma.png",
+        "width": 135,
+        "height": 185
+      },
+      {
+        "file": "decorations/luna.png",
+        "width": 293,
+        "height": 184
+      },
+      {
+        "file": "decorations/gatto_zucca.png",
+        "width": 225,
+        "height": 202
+      },
+      {
+        "file": "decorations/casa_stregata.png",
+        "width": 254,
+        "height": 198
+      },
+      {
+        "file": "decorations/lapide.png",
+        "width": 280,
+        "height": 188
+      },
+      {
+        "file": "decorations/poltrona.png",
+        "width": 308,
+        "height": 224
+      },
+      {
+        "file": "decorations/ghirlanda_zucche.png",
+        "width": 349,
+        "height": 141
+      },
+      {
+        "file": "decorations/tazza.png",
+        "width": 197,
+        "height": 205
+      },
+      {
+        "file": "decorations/ghirlanda_stelle.png",
+        "width": 299,
+        "height": 121
+      },
+      {
+        "file": "decorations/popcorn.png",
+        "width": 189,
+        "height": 196
+      },
+      {
+        "file": "decorations/festoni.png",
+        "width": 330,
+        "height": 138
+      }
+    ],
+    "source_sheet": "a_polished_cute_cartoon_sticker_sheet_on_a_tran.png"
+  },
+  "06_Custom_Theme": {
+    "background": "background.png",
+    "assets": [],
+    "note": "Asset riutilizzabili dagli altri temi o caricati dall’utente; gradiente modificabile via CSS."
+  }
+}
